@@ -2,6 +2,10 @@
 
 # Laravel Rust User
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-user?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-user/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-user/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-user/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-user?style=flat-square)](LICENSE.md)
+
 A ready-made `User` model for [Laravel for Rust](https://laravel.com/rust). It's the users table the jeffersongoncalves starter kits share, and it comes with:
 
 - the `users` migration (status, profile columns, custom fields)
