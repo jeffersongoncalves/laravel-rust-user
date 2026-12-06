@@ -191,10 +191,11 @@ pub struct UserServiceProvider;
 
 impl ServiceProvider for UserServiceProvider {
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.events().listen(forget_count_on_create);
         app.events().listen(forget_count_on_delete);
         app.instance(ActiveUsers);
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
