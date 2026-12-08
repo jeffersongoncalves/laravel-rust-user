@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-user"
+name = "jeffersongoncalves-laravel-rust-user"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Ready-made User model for Laravel for Rust: users table, session 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-user"
 keywords = ["laravel", "user", "auth", "authentication"]
+
+[lib]
+name = "laravel_rust_user"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }

@@ -21,7 +21,7 @@ Rust port of [jeffersongoncalves/laravel-user](https://github.com/jeffersongonca
 
 ```toml
 [dependencies]
-laravel-rust-user = "0.2"
+jeffersongoncalves-laravel-rust-user = "0.2"
 ```
 
 ```rust
